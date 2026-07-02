@@ -1,0 +1,31 @@
+# --- Node / Next.js (the 3D app) ---
+node_modules/
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# --- Secrets ---
+.env
+.env.local
+.env*.local
+
+# --- Python engine ---
+engine/.venv/
+__pycache__/
+*.pyc
+engine/scripts/*.log
+
+# --- Generated app workspaces (each has its own git repo + node_modules junction) ---
+engine/workspaces/
+
+# --- Local test artifacts ---
+test*.json
+test*.html
+test-output.*
+
+# --- OS ---
+.DS_Store
+Thumbs.db

@@ -29,3 +29,7 @@ test-output.*
 # --- OS ---
 .DS_Store
 Thumbs.db
+
+# test/run artifacts
+*.log
+*.out
